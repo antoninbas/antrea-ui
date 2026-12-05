@@ -18,12 +18,6 @@ rules:
   - apiGroups:
       - ""
     resources:
-      - "secrets"
-    verbs:
-      - "create"
-  - apiGroups:
-      - ""
-    resources:
       - "serviceaccounts"
     resourceNames:
       - "antrea-ui-admin"
